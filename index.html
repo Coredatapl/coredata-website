@@ -36,6 +36,7 @@
     <link rel="icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" sizes="76x76" href="/apple-icon.png" />
     <link rel="manifest" href="/manifest.json" />
+    <link rel="preconnect" href="https://challenges.cloudflare.com" />
     <title>Coredata - AI Automation & Intelligent Business Solutions</title>
   </head>
   <body>
@@ -52,6 +53,12 @@
       gtag("js", new Date());
       gtag("config", "G-HV1JVXKY1Z");
     </script>
+    <!-- Cloudflare Turnstile protection -->
+    <script
+      src="https://challenges.cloudflare.com/turnstile/v0/api.js"
+      async
+      defer
+    ></script>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
