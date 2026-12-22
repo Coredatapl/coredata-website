@@ -9,8 +9,6 @@ import Spacer from "./ui/Spacer";
 
 export default function Footer() {
   const year = new Date().getFullYear();
-  const regonNumber = 389256815;
-  const nipNumber = 7971953479;
 
   return (
     <footer className="relative flex w-full py-10 pt-40 overflow-hidden bg-slate-200">
@@ -56,11 +54,11 @@ export default function Footer() {
             <div className="hidden md:flex flex-col min-w-2 lg:min-w-4"></div>
             <div className="hidden lg:flex flex-col min-w-40 xl:pr-10 2xl:pr-20 text-sm xl:text-md">
               <h3 className="font-semibold text-base">Address</h3>
-              <p className="mt-0 pt-4">Warsaw</p>
+              <p className="mt-0 pt-4">Coredata Poland</p>
+              <br />
+              <p className="mt-0">Warsaw</p>
               <p className="mt-0">Masovian district</p>
               <p className="mt-0 mb-2">Poland, PL</p>
-              <p className="mt-0">REGON {regonNumber}</p>
-              <p className="mt-0 pb-10">NIP {nipNumber}</p>
             </div>
             <div className="flex flex-col min-w-10 md:min-w-20 md:border-l border-solid border-slate-300"></div>
             <div className="flex flex-col min-w-28 md:min-w-40">
