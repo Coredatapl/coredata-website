@@ -10,8 +10,6 @@ import imgIconReact from "../assets/img/icons/icon-react.svg";
 import imgIconSupabase from "../assets/img/icons/icon-supabase.svg";
 import imgIconTypescript from "../assets/img/icons/icon-typescript.svg";
 import imgLogoAikido from "../assets/img/logos/aikido.webp";
-import imgLogoCert from "../assets/img/logos/cert.webp";
-import imgLogoGithubCopilot from "../assets/img/logos/github-copilot.webp";
 import imgLogoOwasp from "../assets/img/logos/owasp.webp";
 import imgLogoQlty from "../assets/img/logos/qlty.webp";
 import imgLogoSentry from "../assets/img/logos/sentry.webp";
@@ -199,7 +197,7 @@ export default function Technologies() {
       </Section>
 
       <Section
-        id={AppComponents.security}
+        id={AppComponents.tools}
         bgColor="bg-brand-green"
         style="relative pt-28 md:pt-20 bg-linear-to-b from-brand-green via-brand-sky to-brand-blue"
       >
@@ -211,7 +209,7 @@ export default function Technologies() {
             bgColor="bg-white/80"
           />
           <Header message="Security & Quality Tools" theme={AppTheme.Light} />
-          <div className="relative z-10 grid grid-cols-2 lg:grid-cols-2 gap-px mb-40 overflow-hidden rounded-2xl border border-gray-200 bg-slate-200 shadow-2xl">
+          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-px mb-40 overflow-hidden rounded-2xl border border-gray-200 bg-slate-200 shadow-2xl">
             <div className="flex flex-col h-full p-4 bg-white hover:bg-slate-200 transition-colors duration-300">
               <div className="flex justify-between">
                 <div className="mb-2 font-semibold">OWASP</div>
@@ -351,56 +349,6 @@ export default function Technologies() {
               <div className="mt-2">
                 <NavItem
                   path={"https://qlty.sh"}
-                  label="Learn more"
-                  icon="fi-sr-arrow-right"
-                  className="block transition-colors transition-discrete duration-300 ease-in-out hover:text-brand-blue"
-                />
-              </div>
-            </div>
-            <div className="flex flex-col h-full p-4 bg-white hover:bg-slate-200 transition-colors duration-300">
-              <div className="flex justify-between">
-                <div className="font-semibold">GitHub Copilot</div>
-                <div className="flex mb-2">
-                  <img
-                    alt="GitHub Copilot"
-                    className="max-h-[1.5rem]"
-                    src={imgLogoGithubCopilot}
-                  />
-                </div>
-              </div>
-              <div className="text-sm text-slate-600 sm:grow">
-                An AI assistant that scans code for security vulnerabilities in
-                real time and blocks insecure coding patterns before they are
-                committed.
-              </div>
-              <div className="mt-2">
-                <NavItem
-                  path={"https://github.com/features/copilot"}
-                  label="Learn more"
-                  icon="fi-sr-arrow-right"
-                  className="block transition-colors transition-discrete duration-300 ease-in-out hover:text-brand-blue"
-                />
-              </div>
-            </div>
-            <div className="flex flex-col h-full p-4 bg-white hover:bg-slate-200 transition-colors duration-300">
-              <div className="flex justify-between">
-                <div className="font-semibold">CERT</div>
-                <div className="flex mb-2">
-                  <img
-                    alt="CERT"
-                    className="max-h-[1.5rem]"
-                    src={imgLogoCert}
-                  />
-                </div>
-              </div>
-              <div className="text-sm text-slate-600 sm:grow">
-                The Polish national computer emergency response team responsible
-                for monitoring, analyzing, and mitigating cybersecurity threats
-                across the country.
-              </div>
-              <div className="mt-2">
-                <NavItem
-                  path={"https://cert.pl"}
                   label="Learn more"
                   icon="fi-sr-arrow-right"
                   className="block transition-colors transition-discrete duration-300 ease-in-out hover:text-brand-blue"
