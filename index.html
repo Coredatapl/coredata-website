@@ -8,6 +8,10 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data:; script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; frame-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://server.coredata.pl https://www.googletagmanager.com https://region1.google-analytics.com; form-action 'self'; base-uri 'self'; object-src 'none';"
+    />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#000000" />
@@ -38,8 +42,6 @@
     <link rel="manifest" href="/manifest.json" />
     <link rel="preconnect" href="https://challenges.cloudflare.com" />
     <title>Coredata - AI Automation & Intelligent Business Solutions</title>
-  </head>
-  <body>
     <!-- Google tag (gtag.js) -->
     <script
       async
@@ -59,6 +61,8 @@
       async
       defer
     ></script>
+  </head>
+  <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
